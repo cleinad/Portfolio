@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Chen</title>
+  <meta name="description" content="Daniel Chen's portfolio.">
+  <link rel="alternate" hreflang="zh-Hans" href="/zh/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div class="identity">
+        <div class="portrait">
+          <img src="/images/daniel-chen-portrait.jpg" alt="Portrait of Daniel Chen" width="724" height="1086">
+        </div>
+        <div>
+          <h1>Daniel Chen</h1>
+          <p class="alt-name" lang="zh-Hans">陈思远</p>
+        </div>
+      </div>
+      <nav class="links" aria-label="Links">
+        <a href="https://github.com/cleinad">GitHub</a>
+        <a href="https://x.com/danielsychen">X</a>
+        <a href="mailto:danieltwentytwo@gmail.com">Email</a>
+        <a href="/resume-en/Daniel%20Chen%20Resume.pdf">Resume</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo" src="/logos/ubc.png" alt="" width="40" height="40">
+          <div>The University of British Columbia<span>Business and Computer Science</span></div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/pku.png" alt="" width="40" height="40">
+          <div>Peking University<span>Guanghua School of Management</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work experience</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo fill" src="/logos/nicola-wealth.jpg" alt="" width="40" height="40">
+          <div>
+            Nicola Wealth<span class="entry-role"> · Contract Software Developer</span>
+            <p class="entry-description">Built 47% of Nicola Wealth’s shared component library, giving internal apps a consistent interface across frameworks.</p>
+          </div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/opt-out-rights.png" alt="" width="40" height="40">
+          <div>
+            Opt Out Rights<span class="entry-role"> · Software Engineer Intern</span>
+            <p class="entry-description">Built a Firefox filter that blocks third-party trackers locally using 55,496 EasyPrivacy rules. In a 50,000-request benchmark, 95% of requests took less than 0.01 ms to check.</p>
+          </div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/boardwalk.jpg" alt="" width="40" height="40">
+          <div>
+            Boardwalk REIT<span class="entry-role"> · Procurement Coordinator (Purchasing and Scheduling Team)</span>
+            <p class="entry-description">Fulfilled over 500 purchase orders and processed 2,000 purchase order line items.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Volunteer experience</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo logo-supermileage" src="/logos/ubc-supermileage.png" alt="" width="72" height="40">
+          <div>
+            UBC Supermileage
+            <p class="entry-description">Secured $10,000 in sponsorship for the team.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="work">
+      <h2>Projects</h2>
+
+      <article class="project" id="proquote">
+        <header>
+          <h3>Proquote</h3>
+          <p class="meta"><img class="meta-logo" src="/logos/y-combinator.ico" alt="" width="14" height="14"> Y Combinator Browser Use Hackathon · <a href="https://github.com/cleinad/Proquote">GitHub</a></p>
+        </header>
+        <div class="body">
+          <p>Prices a plain-language parts list across retailers by sending one browser agent per part and retailer. Each agent runs in its own process with a time budget, and every status change streams into Convex, so searches update live and a failed run can recover.</p>
+        </div>
+      </article>
+
+      <article class="project" id="housr">
+        <header>
+          <h3>Housr</h3>
+        </header>
+        <div class="body">
+          <p>Off-campus housing for UBC students, with saved searches and direct messages to landlords; 25 landlords have signed on. Photos are compressed by a Lambda function and served from CloudFront, which cut load time by 35%.</p>
+          <a class="shot" href="/images/housr.jpg"><img src="/images/housr.jpg" width="1600" height="909" loading="lazy" alt="Housr's landing page, listing rooms near UBC"></a>
+        </div>
+      </article>
+
+      <article class="project" id="point-cloud">
+        <header>
+          <h3>Point Cloud Visualizer</h3>
+          <p class="meta"><a href="https://github.com/cleinad/point-cloud-viewer">GitHub</a></p>
+        </header>
+        <div class="body">
+          <p>A C++ viewer for laser scans of more than 8 million points. Keeping one point in every 50 cuts rendering work by 98% while preserving the shape of the scan.</p>
+          <a class="shot" href="/images/point-cloud.jpg"><img src="/images/point-cloud.jpg" width="1600" height="727" loading="lazy" alt="A scanned street front of old buildings, rendered as points in the viewer"></a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

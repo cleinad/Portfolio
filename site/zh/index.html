@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>陈思远</title>
+  <meta name="description" content="陈思远的个人作品集。">
+  <link rel="alternate" hreflang="en" href="/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div class="identity">
+        <div class="portrait">
+          <img src="/images/daniel-chen-portrait.jpg" alt="陈思远的肖像" width="724" height="1086">
+        </div>
+        <div>
+          <h1>陈思远</h1>
+          <p class="alt-name" lang="en">Daniel Chen</p>
+        </div>
+      </div>
+      <nav class="links" aria-label="链接">
+        <a href="https://github.com/cleinad">GitHub</a>
+        <a href="https://x.com/danielsychen">X</a>
+        <a href="mailto:danieltwentytwo@gmail.com">邮箱</a>
+        <a href="/resume-cn/Daniel%20Chen%20Resume%20(Chinese).pdf">简历</a>
+        <a href="/" lang="en" hreflang="en">English</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>教育经历</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo" src="/logos/ubc.png" alt="" width="40" height="40">
+          <div>英属哥伦比亚大学<span>计算机科学与商科</span></div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/pku.png" alt="" width="40" height="40">
+          <div>北京大学<span>光华管理学院</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>工作经历</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo fill" src="/logos/nicola-wealth.jpg" alt="" width="40" height="40">
+          <div>
+            Nicola Wealth<span class="entry-role"> · 合同制软件开发工程师</span>
+            <p class="entry-description">开发了 Nicola Wealth 共享组件库中 47% 的组件，让使用不同前端框架的内部应用保持一致的界面体验。</p>
+          </div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/opt-out-rights.png" alt="" width="40" height="40">
+          <div>
+            Opt Out Rights<span class="entry-role"> · 软件工程实习生</span>
+            <p class="entry-description">开发了 Firefox 跟踪拦截器，使用 55,496 条 EasyPrivacy 规则在本地拦截第三方跟踪请求。在 50,000 次请求的基准测试中，95% 的请求在不到 0.01 毫秒内完成规则匹配。</p>
+          </div>
+        </li>
+        <li>
+          <img class="logo" src="/logos/boardwalk.jpg" alt="" width="40" height="40">
+          <div>
+            Boardwalk REIT<span class="entry-role"> · 采购协调员（采购与调度团队）</span>
+            <p class="entry-description">完成超过 500 份采购订单，并处理了 2,000 条采购订单明细。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>志愿经历</h2>
+      <ul class="entries">
+        <li>
+          <img class="logo logo-supermileage" src="/logos/ubc-supermileage.png" alt="" width="72" height="40">
+          <div>
+            UBC Supermileage
+            <p class="entry-description">为团队争取到 $10,000 的赞助。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="work">
+      <h2>项目</h2>
+
+      <article class="project" id="proquote">
+        <header>
+          <h3>Proquote</h3>
+          <p class="meta"><img class="meta-logo" src="/logos/y-combinator.ico" alt="" width="14" height="14"> Y Combinator Browser Use 黑客松 · <a href="https://github.com/cleinad/Proquote">GitHub</a></p>
+        </header>
+        <div class="body">
+          <p>输入一份自然语言的零件清单，按“零件 × 零售商”各派一个浏览器代理去比价。每个代理在独立进程中运行、有时间上限；状态变化实时写入 Convex，搜索进度即时可见，出错的任务也能恢复。</p>
+        </div>
+      </article>
+
+      <article class="project" id="housr">
+        <header>
+          <h3>Housr</h3>
+        </header>
+        <div class="body">
+          <p>面向 UBC 学生的校外租房平台，可以保存搜索、直接联系房东，已有 25 位房东入驻。照片经 Lambda 压缩、由 CloudFront 分发，加载时间缩短 35%。</p>
+          <a class="shot" href="/images/housr.jpg"><img src="/images/housr.jpg" width="1600" height="909" loading="lazy" alt="Housr 首页，列出 UBC 附近的房源"></a>
+        </div>
+      </article>
+
+      <article class="project" id="point-cloud">
+        <header>
+          <h3>点云查看器</h3>
+          <p class="meta"><a href="https://github.com/cleinad/point-cloud-viewer">GitHub</a></p>
+        </header>
+        <div class="body">
+          <p>用 C++ 写的激光扫描数据查看器，可处理超过 800 万个点。每 50 个点保留 1 个，渲染负载降低 98%，扫描形状不变。</p>
+          <a class="shot" href="/images/point-cloud.jpg"><img src="/images/point-cloud.jpg" width="1600" height="727" loading="lazy" alt="查看器以点云渲染的一排老建筑街景"></a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
